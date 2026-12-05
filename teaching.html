@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>teaching | Ubaid Tantary</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="font-weight-bold">Ubaid</span> Tantary</a>
+    <ul class="nav">
+      <li><a href="index.html">about</a></li>
+      <li><a href="publications.html">publications</a></li>
+      <li><a href="cv.html">cv</a></li>
+      <li class="active"><a href="teaching.html">teaching</a></li>
+      <li><button id="light-toggle" title="Change theme"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container post teaching">
+  <header class="post-header">
+    <h1 class="post-title">teaching</h1>
+    <p class="desc">Courses I have taught at PMU, Kent State and PUCPR.</p>
+  </header>
+
+  <h3>Prince Mohammad Bin Fahd University</h3>
+  <ul>
+    <li><strong>Physics for Engineers II</strong>, lectures and laboratory, Spring 2026</li>
+    <li><strong>Introductory Physics I</strong>, lectures and laboratory, Fall 2025</li>
+    <li><strong>Physics for Engineers I</strong>, laboratory, Fall 2025</li>
+  </ul>
+
+  <h3>Kent State University and PUCPR</h3>
+  <ul>
+    <li><strong>Seven Ideas That Shook the Universe</strong>, Kent State University and PUCPR, Brazil, 2022 – 2024<br>
+      A course for non-science majors on how physics developed, from Greek natural philosophy through Newton, Maxwell, Einstein and Schrödinger to string theory. I helped design it and taught it.</li>
+    <li><strong>College Physics II</strong>, instructor, Kent State University, 2023<br>
+      Electricity and magnetism, special relativity and an introduction to quantum mechanics.</li>
+    <li><strong>College Physics I and II</strong>, laboratory teaching assistant, Kent State University, 2017 – 2020</li>
+  </ul>
+</div>
+
+<footer>
+  <div class="container">© Copyright <span id="year">2026</span> Ubaid Tantary.</div>
+</footer>
+
+</body>
+</html>
