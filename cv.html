@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cv | Ubaid Tantary</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+    window.MathJax = { tex: { inlineMath: [["$", "$"], ["\\(", "\\)"]] } };
+  </script>
+  <script src="site.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="font-weight-bold">Ubaid</span> Tantary</a>
+    <ul class="nav">
+      <li><a href="index.html">about</a></li>
+      <li><a href="publications.html">publications</a></li>
+      <li class="active"><a href="cv.html">cv</a></li>
+      <li><a href="teaching.html">teaching</a></li>
+      <li><button id="light-toggle" title="Change theme"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container post">
+  <header class="post-header">
+    <h1 class="post-title">cv</h1>
+    <p class="desc">The full list of papers is on the <a href="publications.html">publications</a> page.</p>
+  </header>
+
+  <div class="card">
+    <h3 class="card-title">Positions</h3>
+    <ul class="list-group">
+      <li class="list-group-item"><div class="when"><span class="badge">2025 – present</span></div><div class="what"><h6>Assistant Professor</h6><div class="sub">Department of Mathematics and Natural Sciences, Prince Mohammad Bin Fahd University, Saudi Arabia</div></div></li>
+      <li class="list-group-item"><div class="when"><span class="badge">2024 – 2025</span></div><div class="what"><h6>Postdoctoral Fellow</h6><div class="sub">Winnipeg Institute for Theoretical Physics and Brandon University, Canada</div></div></li>
+      <li class="list-group-item"><div class="when"><span class="badge">2022 – 2023</span></div><div class="what"><h6>Lecturer/Instructor</h6><div class="sub">Department of Physics, Kent State University, USA</div></div></li>
+      <li class="list-group-item"><div class="when"><span class="badge">2022</span></div><div class="what"><h6>Lecturer/Instructor</h6><div class="sub">Pontifical Catholic University of Paraná (PUCPR), Curitiba, Brazil</div></div></li>
+      <li class="list-group-item"><div class="when"><span class="badge">2017 – 2024</span></div><div class="what"><h6>Graduate Research and Teaching Assistant</h6><div class="sub">Department of Physics, Kent State University, USA</div></div></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3 class="card-title">Education</h3>
+    <ul class="list-group">
+      <li class="list-group-item"><div class="when"><span class="badge">2019 – 2024</span></div><div class="what"><h6>Ph.D. in Physics</h6><div class="sub">Center for Nuclear Research, Kent State University, USA<br>Thesis <em>Thermodynamics of $\mathcal{N}=4$ supersymmetric Yang-Mills theory using direct resummation and effective field theory methods</em><br>Advisor Michael Strickland</div></div></li>
+      <li class="list-group-item"><div class="when"><span class="badge">2017 – 2019</span></div><div class="what"><h6>M.A. in Physics</h6><div class="sub">Kent State University, USA</div></div></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3 class="card-title">Schools</h3>
+    <ul class="list-group">
+      <li class="list-group-item"><div class="when"><span class="badge">2023</span></div><div class="what"><h6>GGI Lectures on the Theory of Fundamental Interactions</h6><div class="sub">Galileo Galilei Institute, Florence, Italy</div></div></li>
+      <li class="list-group-item"><div class="when"><span class="badge">2022</span></div><div class="what"><h6>XQCD Ph.D. School</h6><div class="sub">University of Stavanger, Norway</div></div></li>
+      <li class="list-group-item"><div class="when"><span class="badge">2020</span></div><div class="what"><h6>GGI Lectures on the Theory of Fundamental Interactions</h6><div class="sub">Galileo Galilei Institute, Florence, Italy</div></div></li>
+      <li class="list-group-item"><div class="when"><span class="badge">2019</span></div><div class="what"><h6>ECT* Doctoral Training Program, Effective Field Theory Techniques</h6><div class="sub">ECT*, Trento, Italy</div></div></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3 class="card-title">Profiles</h3>
+    <ul class="list-group">
+      <li class="list-group-item"><div class="when"><span class="badge">INSPIRE</span></div><div class="what"><a href="https://inspirehep.net/authors/1975443">inspirehep.net/authors/1975443</a></div></li>
+      <li class="list-group-item"><div class="when"><span class="badge">ORCID</span></div><div class="what"><a href="https://orcid.org/0000-0001-9954-7046">0000-0001-9954-7046</a></div></li>
+      <li class="list-group-item"><div class="when"><span class="badge">Scholar</span></div><div class="what"><a href="https://scholar.google.com/citations?user=nCkHw6MAAAAJ">Google Scholar</a></div></li>
+    </ul>
+  </div>
+</div>
+
+<footer>
+  <div class="container">© Copyright <span id="year">2026</span> Ubaid Tantary.</div>
+</footer>
+
+</body>
+</html>

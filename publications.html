@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>publications | Ubaid Tantary</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+    window.MathJax = { tex: { inlineMath: [["$", "$"], ["\\(", "\\)"]] } };
+  </script>
+  <script src="site.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="font-weight-bold">Ubaid</span> Tantary</a>
+    <ul class="nav">
+      <li><a href="index.html">about</a></li>
+      <li class="active"><a href="publications.html">publications</a></li>
+      <li><a href="cv.html">cv</a></li>
+      <li><a href="teaching.html">teaching</a></li>
+      <li><button id="light-toggle" title="Change theme"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container post">
+  <header class="post-header">
+    <h1 class="post-title">publications</h1>
+    <p class="desc">My papers in reverse chronological order. Citation counts are on <a href="https://inspirehep.net/authors/1975443">INSPIRE</a> and <a href="https://scholar.google.com/citations?user=nCkHw6MAAAAJ">Google Scholar</a>.</p>
+  </header>
+
+  <div class="publications">
+    <div id="all-pubs"></div>
+
+    <h2 class="bibliography">proceedings</h2>
+    <ol class="bibliography" id="proceedings"></ol>
+
+    <h2 class="bibliography">thesis</h2>
+    <ol class="bibliography" id="thesis"></ol>
+  </div>
+</div>
+
+<footer>
+  <div class="container">© Copyright <span id="year">2026</span> Ubaid Tantary.</div>
+</footer>
+
+</body>
+</html>
