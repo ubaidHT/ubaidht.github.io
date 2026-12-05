@@ -141,7 +141,7 @@ html[data-theme="dark"] #light-toggle .fa-moon { display: none; }
 .profile .portrait {
   position: relative;
   width: 100%;
-  aspect-ratio: 1068 / 1380;
+  aspect-ratio: 1 / 1;
   border-radius: .25rem;
   overflow: hidden;
   background: var(--global-code-bg-color);
