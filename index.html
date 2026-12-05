@@ -46,7 +46,9 @@
     <div class="profile">
       <div class="portrait">
         <span class="initials">UT</span>
-        <img src="profile.jpg" alt="Ubaid Tantary" onerror="this.remove()">
+        <img src="profile.jpg" alt="Ubaid Tantary"
+             data-fallback="https://faculty.pmu.edu.sa/Admin/Upload/Faculty_PIC/134379851841432875_ubaid_nn.jpg"
+             onerror="if (this.dataset.fallback) { this.src = this.dataset.fallback; this.removeAttribute('data-fallback'); } else { this.remove(); }">
       </div>
       <div class="more-info"><p>utantary[at]pmu.edu.sa</p></div>
     </div>

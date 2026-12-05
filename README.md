@@ -6,7 +6,7 @@ Personal website of Ubaid Tantary. Plain HTML, CSS and a little JavaScript, serv
 - `publications.html`, `cv.html`, `teaching.html`
 - `style.css` layout and colours (light and dark)
 - `site.js` the publication list
-- `profile.jpg` photo (initials are shown until it exists)
+- `profile.jpg` photo. Until this file exists the site uses the photo from the PMU faculty page, and shows initials if neither loads.
 
 To add a paper, copy an entry at the top of `PUBS` in `site.js` and edit it.
 Titles and abstracts are LaTeX between `$...$`. Set `selected: true` to show it on the front page.
