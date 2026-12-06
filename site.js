@@ -170,6 +170,47 @@ if (proc) renderList(proc, PUBS.filter(p => p.type === "proceedings"));
 const thes = document.getElementById("thesis");
 if (thes) renderList(thes, PUBS.filter(p => p.type === "thesis"));
 
+/* ---------- photos ----------
+   Upload a photo into the photos/ folder on GitHub and it appears on the
+   photos page. The file name becomes the caption, so "Florence 2023.jpg"
+   shows as "Florence 2023". Photos with the latest year come first.
+*/
+
+const IMAGE_FILE = /\.(jpe?g|png|webp|gif)$/i;
+
+function photoYear(name) {
+  const m = name.match(/(19|20)\d\d/g);
+  return m ? Number(m[m.length - 1]) : 0;
+}
+
+function escapeHTML(t) {
+  return t.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+async function loadGallery(el) {
+  let files = [];
+  try {
+    const r = await fetch("https://api.github.com/repos/ubaidHT/ubaidht.github.io/contents/photos");
+    if (r.ok) files = (await r.json()).filter(f => f.type === "file" && IMAGE_FILE.test(f.name));
+  } catch (e) {}
+
+  if (!files.length) {
+    el.outerHTML = `<p class="gallery-empty">Photos coming soon.</p>`;
+    return;
+  }
+
+  files.sort((a, b) => photoYear(b.name) - photoYear(a.name) || a.name.localeCompare(b.name));
+  el.innerHTML = files.map(f => {
+    const src = "photos/" + encodeURIComponent(f.name);
+    const caption = escapeHTML(f.name.replace(IMAGE_FILE, "").replace(/[_-]+/g, " "));
+    return `<figure><a href="${src}"><img src="${src}" alt="${caption}" loading="lazy"></a>` +
+           `<figcaption>${caption}</figcaption></figure>`;
+  }).join("");
+}
+
+const gal = document.getElementById("gallery");
+if (gal) loadGallery(gal);
+
 document.addEventListener("click", e => {
   const b = e.target.closest(".abstract-btn");
   if (!b) return;
