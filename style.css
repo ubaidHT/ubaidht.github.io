@@ -308,6 +308,34 @@ ol.bibliography li { margin-bottom: 1rem; }
 .teaching ul { padding-left: 1.2rem; }
 .teaching li { margin-bottom: .6rem; }
 
+/* ---------- figures in the about text ---------- */
+
+.paper-fig {
+  clear: both;
+  margin: 1.5rem auto 2rem;
+  text-align: center;
+}
+.paper-fig img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  background: #fff;
+  border-radius: .25rem;
+  padding: .5rem;
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, .16), 0 2px 10px 0 rgba(0, 0, 0, .12);
+}
+.paper-fig.narrow img { width: 60%; }
+.paper-fig figcaption {
+  max-width: 85%;
+  margin: .6rem auto 0;
+  font-size: .85rem;
+  color: var(--global-text-color-light);
+}
+@media (max-width: 576px) {
+  .paper-fig.narrow img { width: 100%; }
+  .paper-fig figcaption { max-width: 100%; }
+}
+
 /* ---------- photos ---------- */
 
 .gallery {
