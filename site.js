@@ -211,6 +211,29 @@ async function loadGallery(el) {
 const gal = document.getElementById("gallery");
 if (gal) loadGallery(gal);
 
+/* Clicking a photo shows the whole picture fitted to the screen, instead of
+   opening the full-size file, which some browsers show zoomed in. */
+if (gal) {
+  const box = document.createElement("div");
+  box.className = "lightbox";
+  box.innerHTML = `<img alt=""><p></p>`;
+  document.body.appendChild(box);
+  const close = () => box.classList.remove("open");
+  box.addEventListener("click", close);
+  document.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+
+  document.addEventListener("click", e => {
+    const a = e.target.closest(".gallery a");
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    const img = a.querySelector("img");
+    box.querySelector("img").src = a.getAttribute("href");
+    box.querySelector("img").alt = img.alt;
+    box.querySelector("p").textContent = img.alt;
+    box.classList.add("open");
+  });
+}
+
 document.addEventListener("click", e => {
   const b = e.target.closest(".abstract-btn");
   if (!b) return;

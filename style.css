@@ -364,6 +364,30 @@ ol.bibliography li { margin-bottom: 1rem; }
   text-align: center;
   color: var(--global-text-color-light);
 }
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, .88);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2vh 2vw;
+  cursor: zoom-out;
+}
+.lightbox.open { display: flex; }
+.lightbox img {
+  max-width: 96vw;
+  max-height: 88vh;
+  object-fit: contain;
+  border-radius: .25rem;
+}
+.lightbox p {
+  margin: .75rem 0 0;
+  color: #eee;
+  font-size: .9rem;
+}
 
 /* ---------- footer ---------- */
 
