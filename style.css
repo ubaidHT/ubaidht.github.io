@@ -122,6 +122,18 @@ html[data-theme="dark"] #light-toggle .fa-moon { display: none; }
 
 .post-header { margin-bottom: 1.5rem; }
 
+.couplet {
+  float: right;
+  width: 200px;
+  height: auto;
+  margin: .2rem 0 .5rem 1rem;
+  opacity: .85;
+}
+html[data-theme="dark"] .couplet { filter: invert(1); }
+@media (max-width: 576px) {
+  .couplet { float: none; display: block; width: 170px; margin: 0 0 .75rem auto; }
+}
+
 .post-title {
   font-size: 2.5rem;
   font-weight: 300;
