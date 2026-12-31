@@ -17,6 +17,14 @@ const VENUE_COLORS = {
 
 const PUBS = [
   {
+    year: 2026, type: "article", selected: true, venue: "arXiv",
+    title: String.raw`Three-loop sum-integrals and the free energy of hot $\mathcal{N}=1$ and $\mathcal{N}=2$ supersymmetric Yang-Mills theories`,
+    authors: ["U. Tantary", "Q. Du"],
+    journal: "arXiv", details: "2612.48587 [hep-th] (2026)",
+    doi: "", arxiv: "2612.48587",
+    abstract: String.raw`We show that the cancellation found by Arnold and Zhai in the three-loop free energy of hot gauge theories follows from a single integration by parts at fixed Matsubara frequency. For massless boson and fermion loops, we derive a first-order differential equation relating the $00$ component of the one-loop self-energy to its trace in $d$ spatial dimensions. At $d=3$, the terms that cancel form a total derivative in the radial momentum. We use the $d$-dimensional equation to reduce the hard three-loop sum-integrals in pure $\mathcal{N}=1$ and $\mathcal{N}=2$ supersymmetric Yang-Mills theories with gauge group $SU(N_c)$. We calculate the soft contribution in a three-dimensional effective theory and obtain the free energy through order $\lambda^{5/2}$ in the ’t Hooft coupling $\lambda=g^2N_c$. For $\mathcal{N}=1$, we recover the QCD result for one adjoint Majorana fermion after conversion of the coupling. For $\mathcal{N}=2$, we determine the electric and scalar mass parameters at two loops and evaluate the three-loop vacuum diagrams with two different masses. Neither theory has a term of order $\lambda^{5/2}\ln\lambda$.`
+  },
+  {
     year: 2026, type: "article", selected: true, venue: "Phys. Rev. D",
     title: String.raw`Two-loop hard-thermal-loop-resummed thermodynamics for pure $\mathcal{N}=2$ supersymmetric Yang-Mills theory`,
     authors: ["Q. Du", "B. Luo", "U. Tantary"],
